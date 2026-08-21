@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ふんわり英文法 〜仮定法〜</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kosugi+Maru&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Kosugi Maru', 'Nunito', sans-serif;
+            background-color: #fff0f5; /* ラベンダーブラッシュ */
+            background-image: radial-gradient(#ffc0cb 1px, transparent 1px);
+            background-size: 20px 20px;
+            color: #4a4a4a;
+        }
+
+        .title-ribbon {
+            position: relative;
+            display: inline-block;
+            padding: 10px 40px;
+            background: #ffb6c1; /* ライトピンク */
+            color: white;
+            font-size: 1.5rem;
+            font-weight: bold;
+            border-radius: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        .title-ribbon::before, .title-ribbon::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            width: 20px;
+            height: 20px;
+            background: #ff69b4; /* ホットピンク */
+            border-radius: 50%;
+            transform: translateY(-50%);
+            z-index: -1;
+        }
+
+        .title-ribbon::before { left: -10px; }
+        .title-ribbon::after { right: -10px; }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 15px -3px rgba(255, 182, 193, 0.5), 0 4px 6px -2px rgba(255, 182, 193, 0.3);
+            border: 2px solid #ffe4e1; /* ミスティローズ */
+            transition: transform 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .section-title {
+            color: #ff69b4;
+            border-bottom: 3px dashed #ffb6c1;
+            padding-bottom: 5px;
+            display: inline-block;
+        }
+
+        .formula-box {
+            background-color: #fffacd; /* レモンシフォン */
+            border: 2px dashed #ffd700;
+            border-radius: 15px;
+            padding: 15px;
+            position: relative;
+            margin: 20px 0;
+        }
+
+        .formula-box::before {
+            content: '★公式★';
+            position: absolute;
+            top: -12px;
+            left: 15px;
+            background-color: #ffd700;
+            color: white;
+            padding: 2px 10px;
+            border-radius: 10px;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+
+        .example-box {
+            background-color: #e0ffff; /* ライトシアン */
+            border-left: 5px solid #87ceeb; /* スカイブルー */
+            border-radius: 0 10px 10px 0;
+            padding: 15px;
+            margin-top: 15px;
+        }
+
+        .highlight {
+            background: linear-gradient(transparent 60%, #ffb6c1 60%);
+            font-weight: bold;
+        }
+
+        .heart-icon {
+            color: #ff69b4;
+            font-size: 1.2rem;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <div class="max-w-3xl mx-auto">
+        <header class="text-center mb-12 mt-4">
+            <div class="title-ribbon mb-4">
+                <span class="heart-icon mr-2">♥</span>
+                ふんわり英文法
+                <span class="heart-icon ml-2">♥</span>
+            </div>
+            <h1 class="text-4xl font-bold text-pink-500 mt-4 mb-2">〜 もしも世界が… 仮定法 〜</h1>
+            <p class="text-gray-600 text-lg">「もし〜だったらなぁ」という妄想を英語で表現してみよう！</p>
+        </header>
+
+        <div class="card p-6 md:p-8 mb-8">
+            <h2 class="text-2xl font-bold section-title mb-4">仮定法ってなぁに？ <span class="text-3xl">🤔</span></h2>
+            <p class="mb-4 leading-relaxed">
+                仮定法とは、現実とは違う<span class="highlight">「妄想」や「願望」</span>を表す時の特別な文法のことです。<br>
+                「もし宝くじが当たったらなぁ…」「あの時、もう少し勉強していれば…」<br>
+                そんな現実には起こっていないことを話す時に使います。
+            </p>
+            <div class="bg-pink-50 p-4 rounded-xl border border-pink-200">
+                <p class="font-bold text-pink-600 mb-2">💡 ポイント</p>
+                <p>現実との距離感を出すために、<span class="text-red-500 font-bold">動詞の形を過去にズラす</span>のが最大の特徴です！</p>
+            </div>
+        </div>
+
+        <div class="card p-6 md:p-8 mb-8">
+            <h2 class="text-2xl font-bold section-title mb-4">今の妄想：仮定法過去 <span class="text-3xl">✨</span></h2>
+            <p class="mb-2"><strong>「（今は違うけど）もし今〜だったら、…するのになぁ」</strong>という、現在の事実に反する妄想を表します。</p>
+            
+            <div class="formula-box">
+                <p class="text-center font-bold text-lg md:text-xl">
+                    If S ＋ <span class="text-pink-600">過去形</span> 〜, S ＋ <span class="text-blue-600">助動詞の過去形 (would/could等)</span> ＋ 動詞の原形 ...
+                </p>
+            </div>
+
+            <div class="example-box">
+                <p class="text-gray-700 font-bold mb-1">例文：</p>
+                <p class="text-lg md:text-xl font-nunito mb-1">If I <span class="text-pink-600 font-bold border-b-2 border-pink-400">had</span> wings, I <span class="text-blue-600 font-bold border-b-2 border-blue-400">would fly</span> to you.</p>
+                <p class="text-gray-600">（もし私に羽があったら、あなたのところに飛んでいくのになぁ。）</p>
+                <p class="text-sm text-gray-500 mt-2">※現実には羽はないので、飛んでいけない。</p>
+            </div>
+            
+            <div class="mt-4 p-4 bg-yellow-50 rounded-lg border border-yellow-200 text-sm">
+                <span class="font-bold text-yellow-600">⚠️ 注意：</span> be動詞を使う場合、主語に関わらず <strong>were</strong> を使うのが伝統的です。（例：If I were a bird...）※口語ではwasも使われます。
+            </div>
+        </div>
+
+        <div class="card p-6 md:p-8 mb-8">
+            <h2 class="text-2xl font-bold section-title mb-4">過去の後悔：仮定法過去完了 <span class="text-3xl">💦</span></h2>
+            <p class="mb-2"><strong>「あの時もし〜だったら、…だっただろうに」</strong>という、過去の事実に反する後悔や妄想を表します。</p>
+            
+            <div class="formula-box" style="background-color: #f0fff0; border-color: #3cb371;">
+                <style>.formula-box[style*="#f0fff0"]::before { background-color: #3cb371; }</style>
+                <p class="text-center font-bold text-lg md:text-xl">
+                    If S ＋ <span class="text-pink-600">had ＋ 過去分詞</span> 〜, S ＋ <span class="text-blue-600">助動詞の過去形 ＋ have ＋ 過去分詞</span> ...
+                </p>
+            </div>
+
+            <div class="example-box" style="background-color: #fff5ee; border-color: #ffa07a;">
+                <p class="text-gray-700 font-bold mb-1">例文：</p>
+                <p class="text-lg md:text-xl font-nunito mb-1">If I <span class="text-pink-600 font-bold border-b-2 border-pink-400">had studied</span> harder, I <span class="text-blue-600 font-bold border-b-2 border-blue-400">could have passed</span> the exam.</p>
+                <p class="text-gray-600">（もしもっと一生懸命勉強していたら、試験に合格できただろうに。）</p>
+                <p class="text-sm text-gray-500 mt-2">※実際にはあまり勉強しなかったので、合格できなかった。</p>
+            </div>
+        </div>
+
+        <div class="text-center mt-12 mb-8">
+            <p class="text-xl font-bold text-gray-700 mb-4">〜 まとめ 〜</p>
+            <div class="inline-block bg-white p-6 rounded-3xl shadow-md border-2 border-pink-200">
+                <ul class="text-left space-y-2 text-gray-600 font-bold">
+                    <li>🌸 現実と違う妄想は、<span class="text-pink-500">時間を昔にズラす！</span></li>
+                    <li>🌸 今の妄想 → 過去形を使う（<span class="text-blue-500">仮定法過去</span>）</li>
+                    <li>🌸 過去の妄想 → 過去完了形を使う（<span class="text-purple-500">仮定法過去完了</span>）</li>
+                </ul>
+            </div>
+        </div>
+        
+        <footer class="text-center text-gray-400 text-sm mt-8">
+            <p>© 2026 Funwari English Grammar.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
